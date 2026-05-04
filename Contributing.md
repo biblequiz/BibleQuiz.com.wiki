@@ -1,6 +1,6 @@
 ## What's the Point?
 
-The BibleQuiz.com wiki allows the community to contribute to the knowledge base for the entire Bible Quiz community. The exact organization is a work in progress. The goal is to capture instructions on how to use the apps, how to run meets, how to get started as a team, etc.
+The BibleQuiz.com wiki allows the community to contribute to a knowledge base for the entire Bible Quiz community. The exact organization is a work in progress. The goal is to capture instructions on how to use the apps, how to run meets, how to get started as a team, etc.
 
 ## How does it work?
 
